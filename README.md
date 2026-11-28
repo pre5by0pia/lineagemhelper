@@ -4,7 +4,7 @@ Windows에서 여러 리니지M 창을 모니터링하고, 계정과 캐릭터�
 
 ## 다운로드 및 시작하기
 
-1. [LineageAutoMonitor-v1.3.2.exe 다운로드](https://github.com/pre5by0pia/lineagemhelper/releases/download/v1.3.2/LineageAutoMonitor-v1.3.2.exe)를 누릅니다. 배포 안내는 [v1.0.0 릴리스 페이지](https://github.com/pre5by0pia/lineagemhelper/releases/tag/v1.3.2)에서 확인할 수 있습니다.
+1. [LineageAutoMonitor-v1.3.2.exe 다운로드](https://github.com/pre5by0pia/lineagemhelper/releases/download/v1.3.2/LineageAutoMonitor-v1.3.2.exe)를 누릅니다. 배포 안내는 [v1.3.2 릴리스 페이지](https://github.com/pre5by0pia/lineagemhelper/releases/tag/v1.3.2)에서 확인할 수 있습니다.
 2. 리니지M에 접속하고 모니터를 관리자 권한으로 실행합니다.
 3. 캐릭터를 마을의 Safety Zone에 둔 뒤 계정 그룹 행의 새로고침 버튼으로 캐릭터 목록을 동기화합니다. 던전을 실행하기 전에는 주문서 상태도 확인하세요.
 4. 그룹을 펼쳐 캐릭터를 선택하고 아래의 루틴·던전 설정을 편집합니다. 실행 대상을 체크하고 필요하면 그룹 안에서 행을 드래그해 순서를 바꿉니다.
