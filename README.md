@@ -1,6 +1,9 @@
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/3afe0dcd-30ff-4626-a44a-fdd9269f59f5" />
+
 # 리니지M 모니터
 
 Windows에서 여러 리니지M 창을 모니터링하고, 계정과 캐릭터별로 일일 루틴과 던전 일정을 관리하는 프로그램입니다.
+
 
 ## 다운로드 및 시작하기
 
